@@ -1,0 +1,13 @@
+# Intermediate artifacts regenerated on every routine run (not state).
+# State files that ARE tracked: read_pmids*.json, journal_tiers.json
+
+# PubMed search/fetch intermediates
+esearch_*.json
+efetch_*.xml
+parsed_*.json
+
+# PMID working lists
+fetched_pmids_*.txt
+new_pmids_*.txt
+new_pmids_*.json
+read_pmids_*_sorted.txt
